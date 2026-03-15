@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - FoodHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">🍕 FoodHub</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <button class="theme-toggle" title="Toggle dark mode" aria-label="Theme toggle">
+          <span style="position: absolute; left: 4px; opacity: 1; transition: opacity 0.3s ease;">☀️</span>
+          <span style="position: absolute; left: 26px; opacity: 0; transition: opacity 0.3s ease;">🌙</span>
+          <div class="theme-toggle-circle"></div>
+        </button>
+        <a href="#" class="cart-icon" onclick="openCartSidebar(); return false;">
+          🛒
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LOGIN FORM -->
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1 class="auth-title">Welcome Back!</h1>
+      
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+
+        <div class="auth-link">
+          Don't have an account? <a href="register.html">Register</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" onclick="closeCartSidebar()"></div>
+  <div class="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h2 class="cart-sidebar-title">🛒 Cart</h2>
+      <button class="cart-sidebar-close">✕</button>
+    </div>
+    <div class="cart-sidebar-items"></div>
+    <div class="cart-sidebar-footer">
+      <div class="cart-sidebar-total">
+        <span>Total:</span>
+        <span>₹0</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary" style="width: 100%; text-align: center; display: block;" onclick="closeCartSidebar()">Checkout</a>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

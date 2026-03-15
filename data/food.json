@@ -1,0 +1,112 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "category": "Pizza",
+      "price": 299,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=500&h=500&fit=crop",
+      "description": "Fresh mozzarella, basil, and tomato sauce"
+    },
+    {
+      "id": 2,
+      "name": "Pepperoni Pizza",
+      "category": "Pizza",
+      "price": 349,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07f4ee?w=500&h=500&fit=crop",
+      "description": "Classic pepperoni with extra cheese"
+    },
+    {
+      "id": 3,
+      "name": "Cheese Burger",
+      "category": "Burger",
+      "price": 249,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=500&fit=crop",
+      "description": "Juicy beef patty with melted cheddar"
+    },
+    {
+      "id": 4,
+      "name": "Spicy Burger",
+      "category": "Burger",
+      "price": 279,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b814da6d?w=500&h=500&fit=crop",
+      "description": "Spiced beef with jalapenos and special sauce"
+    },
+    {
+      "id": 5,
+      "name": "Hyderabadi Biryani",
+      "category": "Biryani",
+      "price": 349,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1623339855185-e74fd6c9de9e?w=500&h=500&fit=crop",
+      "description": "Fragrant rice with tender meat and spices"
+    },
+    {
+      "id": 6,
+      "name": "Lucknow Biryani",
+      "category": "Biryani",
+      "price": 329,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a104?w=500&h=500&fit=crop",
+      "description": "Creamy biryani with aromatic spices"
+    },
+    {
+      "id": 7,
+      "name": "Chocolate Cake",
+      "category": "Desserts",
+      "price": 199,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&h=500&fit=crop",
+      "description": "Rich chocolate cake with fudgy frosting"
+    },
+    {
+      "id": 8,
+      "name": "Vanilla Ice Cream",
+      "category": "Desserts",
+      "price": 149,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&h=500&fit=crop",
+      "description": "Creamy vanilla ice cream scoop"
+    },
+    {
+      "id": 9,
+      "name": "Cold Coffee",
+      "category": "Drinks",
+      "price": 129,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=500&fit=crop",
+      "description": "Chilled coffee with milk and cream"
+    },
+    {
+      "id": 10,
+      "name": "Fresh Mango Juice",
+      "category": "Drinks",
+      "price": 99,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500&h=500&fit=crop",
+      "description": "Fresh mango juice with ice"
+    },
+    {
+      "id": 11,
+      "name": "Chicken Pasta Alfredo",
+      "category": "Pizza",
+      "price": 329,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&h=500&fit=crop",
+      "description": "Creamy pasta with grilled chicken"
+    },
+    {
+      "id": 12,
+      "name": "Grilled Sandwich",
+      "category": "Burger",
+      "price": 219,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1528735602780-cf6f39f1d0d0?w=500&h=500&fit=crop",
+      "description": "Crispy toasted sandwich with veggies"
+    }
+  ]
+}
